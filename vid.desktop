@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Vid
+Comment=Record, trim, and compare videos
+Exec=python3 /home/lance/Projects/vid/launcher.py
+Icon=video-x-generic
+Type=Application
+Categories=Video;AudioVideo;
+StartupWMClass=dev.local.VideoLauncher
